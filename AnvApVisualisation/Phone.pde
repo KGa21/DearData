@@ -1,21 +1,30 @@
-// Phone superclass.
+// Phone Superclass.
 class Phone {
   float xPos, yPos;
-  float width = 10;
-  float height = 30;
+  float phoneWidth = 38;
+  float phoneHeight = 72;
   color phoneColour;
   float cornerRoundness; // Controlling how round phone corners are.
-  // Sharp for androids, rounded for ios.
-  
+  // Sharp for Androids, rounded for IOS.
+
+  String hand;
+  String location;
+  String notes;
+  String date;
+
   // Setting starting position of phone object.
-  Phone(float startingX, float startingY) {
+  Phone(float startingX, float startingY, String hand, String location, String notes, String date) {
     xPos = startingX;
     yPos = startingY;
+    this.hand = hand;
+    this.location = location;
+    this.notes = notes;
+    this.date = date;
   }
-  
-  void displayPhone() {
+
+  void displayPhones() {
     fill(phoneColour);
     noStroke();
-    rect(xPos, yPos, width, height, cornerRoundness);
-  }  
+    rect(xPos, yPos, phoneWidth, phoneHeight, cornerRoundness);
+  }
 }
